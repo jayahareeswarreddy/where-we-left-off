@@ -94,6 +94,7 @@ No. By default it goes in `.git/info/exclude`, so it stays on your machine. Comm
 ## Part of a series
 
 The first skill in the series is [only-what-i-asked](https://github.com/jayahareeswarreddy/only-what-i-asked), which stops agents changing what you didn't ask for.
+- [break-the-loop](https://github.com/jayahareeswarreddy/break-the-loop): stops agents retrying the same failing fix
 
 ## License
 
