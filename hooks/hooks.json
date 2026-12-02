@@ -1,0 +1,8 @@
+{
+  "description": "where-we-left-off: load HANDOFF.md automatically at session start",
+  "hooks": {
+    "SessionStart": [
+      {"matcher": "startup|resume|clear|compact", "hooks": [{"type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/handoff_hook.py\" 2>/dev/null || python \"${CLAUDE_PLUGIN_ROOT}/hooks/handoff_hook.py\""}]}
+    ]
+  }
+}
