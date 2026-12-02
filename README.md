@@ -39,6 +39,12 @@ The full template is in [skills/where-we-left-off/references/template.md](skills
 
 ## Install
 
+**Any agent** (Claude Code, Codex, Cursor, OpenCode and 75+ more, via [skills.sh](https://skills.sh)):
+
+```bash
+npx skills add jayahareeswarreddy/where-we-left-off
+```
+
 **Claude Code** (plugin):
 
 ```bash
