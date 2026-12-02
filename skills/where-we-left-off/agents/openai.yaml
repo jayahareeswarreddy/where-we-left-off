@@ -1,0 +1,4 @@
+interface:
+  display_name: "Where we left off"
+  short_description: "Write and read a verified HANDOFF.md between sessions"
+  default_prompt: "Use $where-we-left-off to write a handoff for this session."

@@ -1,0 +1,12 @@
+{
+  "name": "where-we-left-off",
+  "description": "Continue where you left off across agent sessions",
+  "owner": { "name": "jayahareeswarreddy" },
+  "plugins": [
+    {
+      "name": "where-we-left-off",
+      "source": "./",
+      "description": "Writes and reads a short, verified HANDOFF.md between agent sessions"
+    }
+  ]
+}

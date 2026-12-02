@@ -1,0 +1,10 @@
+{
+  "name": "where-we-left-off",
+  "description": "Session handoff for coding agents: a short, verified HANDOFF.md so the next session continues where you left off",
+  "version": "0.1.0",
+  "author": { "name": "jayahareeswarreddy", "url": "https://github.com/jayahareeswarreddy" },
+  "homepage": "https://github.com/jayahareeswarreddy/where-we-left-off",
+  "repository": "https://github.com/jayahareeswarreddy/where-we-left-off",
+  "license": "MIT",
+  "keywords": ["handoff", "context", "memory", "session", "agent-skills"]
+}
