@@ -46,6 +46,8 @@ claude plugin marketplace add jayahareeswarreddy/where-we-left-off
 claude plugin install where-we-left-off@where-we-left-off
 ```
 
+The plugin also installs a **session-start hook** that loads `HANDOFF.md` into the agent's context automatically, so resuming doesn't depend on the agent remembering the skill.
+
 **Claude Code, Codex, OpenClaw** (installer, copies the skill to every agent it finds):
 
 ```bash
