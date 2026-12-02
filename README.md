@@ -2,6 +2,8 @@
 
 **Make Claude Code, Codex, Cursor and OpenClaw remember where you left off between sessions.**
 
+![Demo: session 1 writes HANDOFF.md, a new session continues from it](examples/demo.gif)
+
 Every new agent session starts from zero. You re-explain the project, the agent re-opens decisions you already made, and it re-tries the fix that failed yesterday. Long sessions get compacted and lose the details too.
 
 `where-we-left-off` is an agent skill that fixes this with one small file. At the end of a session the agent writes `HANDOFF.md`: the goal, verified git state, decisions with their reasons, **approaches that were tried and rejected**, gotchas, and the exact next step. At the start of the next session, the same or a different agent reads it, checks it against the repo, tells you in 3 lines where things stand, and carries on.
